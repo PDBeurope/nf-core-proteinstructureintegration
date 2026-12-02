@@ -1,4 +1,4 @@
-# nf-core/sifts: Citations
+# nf-core/proteinstructureintegration: Citations
 
 ## [nf-core](https://pubmed.ncbi.nlm.nih.gov/32055031/)
 
