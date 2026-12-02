@@ -1,4 +1,4 @@
-# nf-core/sifts: Output
+# nf-core/proteinstructureintegration: Output
 
 ## Introduction
 

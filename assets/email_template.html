@@ -6,15 +6,15 @@
 
     <meta
       name="description"
-      content="nf-core/sifts: An nf-core pipeline for generating residue-level mappings between protein structures and sequences using SIFTS."
+      content="nf-core/proteinstructureintegration: An nf-core pipeline for generating residue-level mappings between protein structures and sequences using proteinstructureintegration."
     />
-    <title>nf-core/sifts Pipeline Report</title>
+    <title>nf-core/proteinstructureintegration Pipeline Report</title>
   </head>
   <body>
     <div style="font-family: Helvetica, Arial, sans-serif; padding: 30px; max-width: 800px; margin: 0 auto">
       <img src="cid:nfcorepipelinelogo" />
 
-      <h1>nf-core/sifts ${version}</h1>
+      <h1>nf-core/proteinstructureintegration ${version}</h1>
       <h2>Run Name: $runName</h2>
 
       <% if (!success){ out << """
@@ -29,7 +29,7 @@
           border-radius: 4px;
         "
       >
-        <h4 style="margin-top: 0; color: inherit">nf-core/sifts execution completed unsuccessfully!</h4>
+        <h4 style="margin-top: 0; color: inherit">nf-core/proteinstructureintegration execution completed unsuccessfully!</h4>
         <p>The exit status of the task that caused the workflow execution to fail was: <code>$exitStatus</code>.</p>
         <p>The full error message was:</p>
         <pre style="white-space: pre-wrap; overflow: visible; margin-bottom: 0">${errorReport}</pre>
@@ -46,7 +46,7 @@
           border-radius: 4px;
         "
       >
-        nf-core/sifts execution completed successfully!
+        nf-core/proteinstructureintegration execution completed successfully!
       </div>
       """ } %>
 
@@ -105,8 +105,8 @@ $commandLine</pre>
         </tbody>
       </table>
 
-      <p>nf-core/sifts</p>
-      <p><a href="https://github.com/nf-core/sifts">https://github.com/nf-core/sifts</a></p>
+      <p>nf-core/proteinstructureintegration</p>
+      <p><a href="https://github.com/nf-core/proteinstructureintegration">https://github.com/nf-core/proteinstructureintegration</a></p>
     </div>
   </body>
 </html>

@@ -13,7 +13,7 @@ lint:
 
 template:
   org: nf-core
-  name: sifts
+  name: proteinstructureintegration
   description: An nf-core pipeline for generating residue-level mappings between protein
     structures and sequences using SIFTS.
   author: Antonio Marinho, Nikos Pechlivanis
