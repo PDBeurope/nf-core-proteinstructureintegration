@@ -3,18 +3,18 @@ title: Contributing
 markdownPlugin: checklist
 ---
 
-# `nf-core/sifts`: Contributing guidelines
+# `nf-core/proteinstructureintegration`: Contributing guidelines
 
 Hi there!
-Thanks for taking an interest in improving nf-core/sifts.
+Thanks for taking an interest in improving nf-core/proteinstructureintegration.
 
-This page describes the recommended nf-core way to contribute to both nf-core/sifts and nf-core pipelines in general, including:
+This page describes the recommended nf-core way to contribute to both nf-core/proteinstructureintegration and nf-core pipelines in general, including:
 
 - [General contribution guidelines](#general-contribution-guidelines): common procedures or guides across all nf-core pipelines.
-- [Pipeline-specific contribution guidelines](#pipeline-specific-contribution-guidelines): procedures or guides specific to the development conventions of nf-core/sifts.
+- [Pipeline-specific contribution guidelines](#pipeline-specific-contribution-guidelines): procedures or guides specific to the development conventions of nf-core/proteinstructureintegration.
 
 > [!NOTE]
-> If you need help using or modifying nf-core/sifts, ask on the nf-core Slack [#sifts](https://nfcore.slack.com/channels/sifts) channel ([join our Slack here](https://nf-co.re/join/slack)).
+> If you need help using or modifying nf-core/proteinstructureintegration, ask on the nf-core Slack [#proteinstructureintegration](https://nfcore.slack.com/channels/proteinstructureintegration) channel ([join our Slack here](https://nf-co.re/join/slack)).
 
 ## General contribution guidelines
 
@@ -23,8 +23,8 @@ This page describes the recommended nf-core way to contribute to both nf-core/si
 To contribute code to any nf-core pipeline:
 
 - [ ] Ensure you have Nextflow, nf-core tools, and nf-test installed. See the [nf-core/tools repository](https://github.com/nf-core/tools) for instructions.
-- [ ] Check whether a GitHub [issue](https://github.com/nf-core/sifts/issues) about your idea already exists. If an issue does not exist, create one so that others are aware you are working on it.
-- [ ] [Fork](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the [nf-core/sifts repository](https://github.com/nf-core/sifts) to your GitHub account.
+- [ ] Check whether a GitHub [issue](https://github.com/nf-core/proteinstructureintegration/issues) about your idea already exists. If an issue does not exist, create one so that others are aware you are working on it.
+- [ ] [Fork](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the [nf-core/proteinstructureintegration repository](https://github.com/nf-core/proteinstructureintegration) to your GitHub account.
 - [ ] Create a branch on your forked repository and make your changes following [pipeline conventions](#pipeline-contribution-conventions) (if applicable).
 - [ ] To fix major bugs, name your branch `patch` and follow the [patch release](#patch-release) process.
 - [ ] Update relevant documentation within the `docs/` folder, use nf-core/tools to update `nextflow_schema.json`, and update `CITATIONS.md`.
@@ -49,17 +49,17 @@ For more detail, see the [blog post](https://nf-co.re/blog/2026/statement-on-ai)
 
 ### Getting help
 
-For further information and help, see the [nf-core/sifts documentation](https://nf-co.re/sifts/usage) or ask on the nf-core [#sifts](https://nfcore.slack.com/channels/sifts) Slack channel ([join our Slack here](https://nf-co.re/join/slack)).
+For further information and help, see the [nf-core/proteinstructureintegration documentation](https://nf-co.re/proteinstructureintegration/usage) or ask on the nf-core [#proteinstructureintegration](https://nfcore.slack.com/channels/proteinstructureintegration) Slack channel ([join our Slack here](https://nf-co.re/join/slack)).
 
 ### GitHub Codespaces
 
-You can contribute to nf-core/sifts without installing a local development environment on your machine by using [GitHub Codespaces](https://github.com/codespaces).
+You can contribute to nf-core/proteinstructureintegration without installing a local development environment on your machine by using [GitHub Codespaces](https://github.com/codespaces).
 
 [GitHub Codespaces](https://github.com/codespaces) is an online developer environment that runs in your browser, complete with VS Code and a terminal.
 Most nf-core repositories include a devcontainer configuration, which creates a GitHub Codespaces environment specifically for Nextflow development.
 The environment includes pre-installed nf-core tools, Nextflow, and a few other helpful utilities via a Docker container.
 
-To get started, open the repository in [Codespaces](https://github.com/nf-core/sifts/codespaces).
+To get started, open the repository in [Codespaces](https://github.com/nf-core/proteinstructureintegration/codespaces).
 
 ### Testing
 
@@ -112,7 +112,7 @@ These tests are run with the latest available version of Nextflow and the minimu
 
 ### Pipeline contribution conventions
 
-nf-core semi-standardises how you write code and other contributions to make the nf-core/sifts code and processing logic more understandable for new contributors and to ensure quality.
+nf-core semi-standardises how you write code and other contributions to make the nf-core/proteinstructureintegration code and processing logic more understandable for new contributors and to ensure quality.
 
 #### Add a new pipeline step
 

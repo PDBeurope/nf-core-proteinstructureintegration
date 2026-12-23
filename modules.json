@@ -1,6 +1,6 @@
 {
-    "name": "nf-core/sifts",
-    "homePage": "https://github.com/nf-core/sifts",
+    "name": "nf-core/proteinstructureintegration",
+    "homePage": "https://github.com/nf-core/proteinstructureintegration",
     "repos": {
         "https://github.com/nf-core/modules.git": {
             "modules": {

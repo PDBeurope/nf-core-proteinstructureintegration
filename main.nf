@@ -1,11 +1,11 @@
 #!/usr/bin/env nextflow
 /*
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    nf-core/sifts
+    nf-core/proteinstructureintegration
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    Github : https://github.com/nf-core/sifts
-    Website: https://nf-co.re/sifts
-    Slack  : https://nfcore.slack.com/channels/sifts
+    Github : https://github.com/nf-core/proteinstructureintegration
+    Website: https://nf-co.re/proteinstructureintegration
+    Slack  : https://nfcore.slack.com/channels/proteinstructureintegration
 ----------------------------------------------------------------------------------------
 */
 
@@ -15,9 +15,9 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 */
 
-include { SIFTS  } from './workflows/sifts'
-include { PIPELINE_INITIALISATION } from './subworkflows/local/utils_nfcore_sifts_pipeline'
-include { PIPELINE_COMPLETION     } from './subworkflows/local/utils_nfcore_sifts_pipeline'
+include { proteinstructureintegration  } from './workflows/proteinstructureintegration'
+include { PIPELINE_INITIALISATION } from './subworkflows/local/utils_nfcore_proteinstructureintegration_pipeline'
+include { PIPELINE_COMPLETION     } from './subworkflows/local/utils_nfcore_proteinstructureintegration_pipeline'
 /*
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     NAMED WORKFLOWS FOR PIPELINE
@@ -27,7 +27,7 @@ include { PIPELINE_COMPLETION     } from './subworkflows/local/utils_nfcore_sift
 //
 // WORKFLOW: Run main analysis pipeline depending on type of input
 //
-workflow NFCORE_SIFTS {
+workflow NFCORE_proteinstructureintegration {
 
     take:
     samplesheet // channel: samplesheet read in from --input
@@ -37,7 +37,7 @@ workflow NFCORE_SIFTS {
     //
     // WORKFLOW: Run pipeline
     //
-    SIFTS (
+    proteinstructureintegration (
         samplesheet,
         params.outdir,
     )
@@ -69,7 +69,7 @@ workflow {
     //
     // WORKFLOW: Run main workflow
     //
-    NFCORE_SIFTS (
+    NFCORE_proteinstructureintegration (
         PIPELINE_INITIALISATION.out.samplesheet
     )
     //

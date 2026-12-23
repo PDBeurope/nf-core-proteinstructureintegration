@@ -1,8 +1,8 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "https://raw.githubusercontent.com/nf-core/sifts/master/nextflow_schema.json",
-    "title": "nf-core/sifts pipeline parameters",
-    "description": "An nf-core pipeline for generating residue-level mappings between protein structures and sequences using SIFTS.",
+    "$id": "https://raw.githubusercontent.com/nf-core/proteinstructureintegration/master/nextflow_schema.json",
+    "title": "nf-core/proteinstructureintegration pipeline parameters",
+    "description": "An nf-core pipeline for generating residue-level mappings between protein structures and sequences using proteinstructureintegration.",
     "type": "object",
     "$defs": {
         "input_output_options": {
@@ -20,7 +20,7 @@
                     "mimetype": "text/csv",
                     "pattern": "^\\S+\\.csv$",
                     "description": "Path to comma-separated file containing information about the samples in the experiment.",
-                    "help_text": "You will need to create a design file with information about the samples in your experiment before running the pipeline. Use this parameter to specify its location. It has to be a comma-separated file with 3 columns, and a header row. See [usage docs](https://nf-co.re/sifts/usage#samplesheet-input).",
+                    "help_text": "You will need to create a design file with information about the samples in your experiment before running the pipeline. Use this parameter to specify its location. It has to be a comma-separated file with 3 columns, and a header row. See [usage docs](https://nf-co.re/proteinstructureintegration/usage#samplesheet-input).",
                     "fa_icon": "fas fa-file-csv"
                 },
                 "outdir": {
